@@ -4,7 +4,12 @@ version = "0.1.0"
 description = "カラオケの音程採点を、ずれの原因を1つずつ足しながら比べる PoC"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "librosa>=0.11.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "soundfile>=0.14.0",
+]
 
 [dependency-groups]
 dev = ["pytest>=8"]
